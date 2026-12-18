@@ -1,0 +1,7 @@
+id,name,recommended_container_ids,item_count
+dorm,College Dorm Room,uhaul-cargo-van|uhaul-ubox|storage-5x5|storage-5x10,13
+studio,Studio Apartment,uhaul-10|pods-8|storage-5x10|uhaul-15,18
+1br,1-Bedroom Apartment,uhaul-15|penske-16|pods-12|storage-10x10,22
+2br,2-Bedroom Apartment,uhaul-20|penske-22|pods-16|storage-10x15,31
+3br,3-Bedroom House,uhaul-26|penske-26|budget-26|storage-10x20,42
+storage-10x10,Full 10x10 Storage Unit Cleanout,storage-10x10|uhaul-15|penske-16|pods-12,18

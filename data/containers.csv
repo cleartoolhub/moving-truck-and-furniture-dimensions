@@ -1,0 +1,28 @@
+id,brand,category,name,interior_length_in,interior_width_in,interior_height_in,advertised_cu_ft,usable_cu_ft_est,door_width_in,door_height_in,max_payload_lbs,has_ramp
+uhaul-cargo-van,uhaul,van,U-Haul 9' Cargo Van,114,67,56,246,215,54,49,4030,false
+uhaul-pickup,uhaul,van,U-Haul 8' Pickup Truck,96,61,22.5,76,68,60,22,2280,false
+uhaul-10,uhaul,truck,U-Haul 10' Mini Mover,119,75,73,402,360,71,67,2850,false
+uhaul-15,uhaul,truck,U-Haul 15' Moving Truck,180,92,86,764,695,87,77,6385,true
+uhaul-20,uhaul,truck,U-Haul 20' Moving Truck,233,92,85,1016,920,87,77,5700,true
+uhaul-26,uhaul,truck,U-Haul 26' Super Mover,314,97,99,1682,1520,93,82,12859,true
+penske-van,penske,van,Penske High-Roof Cargo Van,143,54,81,404,362,52,72,3500,false
+penske-12,penske,truck,Penske 12' Moving Truck,144,78,73,450,405,72,68,3100,false
+penske-16,penske,truck,Penske 16' Moving Truck,192,91,78,800,760,86,74,4300,true
+penske-22,penske,truck,Penske 22' Moving Truck,263,97,97,1200,1180,92,90,10000,true
+penske-26,penske,truck,Penske 26' Moving Truck,311,97,97,1700,1640,92,90,10000,true
+budget-12,budget,truck,Budget 12' Moving Truck,120,75,72,380,342,70,67,3610,false
+budget-16,budget,truck,Budget 16' Moving Truck,192,75,79,658,605,70,73,4460,true
+budget-26,budget,truck,Budget 26' Moving Truck,312,97,97,1698,1610,92,90,9180,true
+pods-8,pods,portable_pod,PODS 8-ft Container,91,79,89,402,370,72,77,5200,false
+pods-12,pods,portable_pod,PODS 12-ft Container,138,84,89,689,597,82,77,4700,false
+pods-16,pods,portable_pod,PODS 16-ft Container,185,85,89,835,810,82,77,4200,false
+upack-relocube,upack,portable_pod,U-Pack ReloCube,70,82,93,308,308,80,88,2500,false
+uhaul-ubox,uhaul,portable_pod,U-Haul U-Box Container,95,56,83.5,257,257,54,80,2000,false
+storage-5x5,storage,storage_unit,5x5 Storage Unit,60,60,96,200,200,36,84,,false
+storage-5x10,storage,storage_unit,5x10 Storage Unit,120,60,96,400,400,36,84,,false
+storage-5x15,storage,storage_unit,5x15 Storage Unit,180,60,96,600,600,36,84,,false
+storage-10x10,storage,storage_unit,10x10 Storage Unit,120,120,96,800,800,96,84,,false
+storage-10x15,storage,storage_unit,10x15 Storage Unit,180,120,96,1200,1200,96,84,,false
+storage-10x20,storage,storage_unit,10x20 Storage Unit,240,120,96,1600,1600,96,84,,false
+storage-10x25,storage,storage_unit,10x25 Storage Unit,300,120,96,2000,2000,96,84,,false
+storage-10x30,storage,storage_unit,10x30 Storage Unit,360,120,96,2400,2400,96,84,,false

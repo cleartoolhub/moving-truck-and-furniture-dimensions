@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-18",
+  "source_url": "https://loadfit.cleartoolhub.com",
+  "recordCount": 6,
+  "records": [
+    {
+      "id": "dorm",
+      "name": "College Dorm Room",
+      "recommended_container_ids": "uhaul-cargo-van|uhaul-ubox|storage-5x5|storage-5x10",
+      "item_count": 13
+    },
+    {
+      "id": "studio",
+      "name": "Studio Apartment",
+      "recommended_container_ids": "uhaul-10|pods-8|storage-5x10|uhaul-15",
+      "item_count": 18
+    },
+    {
+      "id": "1br",
+      "name": "1-Bedroom Apartment",
+      "recommended_container_ids": "uhaul-15|penske-16|pods-12|storage-10x10",
+      "item_count": 22
+    },
+    {
+      "id": "2br",
+      "name": "2-Bedroom Apartment",
+      "recommended_container_ids": "uhaul-20|penske-22|pods-16|storage-10x15",
+      "item_count": 31
+    },
+    {
+      "id": "3br",
+      "name": "3-Bedroom House",
+      "recommended_container_ids": "uhaul-26|penske-26|budget-26|storage-10x20",
+      "item_count": 42
+    },
+    {
+      "id": "storage-10x10",
+      "name": "Full 10x10 Storage Unit Cleanout",
+      "recommended_container_ids": "storage-10x10|uhaul-15|penske-16|pods-12",
+      "item_count": 18
+    }
+  ]
+}

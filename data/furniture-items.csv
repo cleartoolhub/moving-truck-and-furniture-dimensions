@@ -1,0 +1,129 @@
+sku,name,category,length_in,width_in,height_in,weight_lbs,upright_only,can_stack_on_top,attic_eligible
+box-small,Small Moving Box (16x12x12),boxes,16,12,12,30,false,true,true
+box-medium,Medium Moving Box (18x18x16),boxes,18,18,16,40,false,true,false
+box-large,Large Moving Box (18x18x24),boxes,18,18,24,35,false,true,true
+box-xl,Extra-Large Moving Box (24x24x24),boxes,24,24,24,30,false,true,true
+box-book,Heavy-Duty Book Box (12x12x12),boxes,12,12,12,45,false,true,false
+box-dish-pack,Dish Pack Box (18x18x28),boxes,18,18,28,50,true,true,false
+box-wardrobe,Wardrobe Box (24x21x48),boxes,24,21,48,65,true,true,false
+box-tv-55,"TV Moving Box 55"" (50x8x32)",boxes,50,8,32,45,true,false,false
+box-tv-65,"TV Moving Box 65""-75"" (60x8x38)",boxes,60,8,38,60,true,false,false
+box-mirror-art,Mirror / Artwork Picture Box (40x4x30),boxes,40,4,30,25,true,false,true
+tote-27gal,27-Gallon Heavy Plastic Tote (30x20x15),boxes,30,20,15,40,true,true,false
+tote-18gal,18-Gallon Storage Tote (24x16x13),boxes,24,16,13,28,true,true,true
+box-bankers,Banker's File Box (15x12x10),boxes,15,12,10,32,false,true,true
+suitcase-large,Large Checked Suitcase (30x20x12),boxes,30,20,12,35,false,true,true
+bundle-vacuum-mop,Vacuum & Broom/Mop Bundle (52x14x14),boxes,52,14,14,22,false,false,true
+pack-bedding-bags,Bedding & Pillow Bag Bundle (30x22x18),boxes,30,22,18,18,false,false,true
+bed-mattress-twin,Twin Mattress (75x38x10),bedroom,75,38,10,50,false,false,false
+bed-mattress-full,Full / Double Mattress (75x54x11),bedroom,75,54,11,70,false,false,false
+bed-mattress-queen,Queen Mattress (80x60x12),bedroom,80,60,12,85,false,false,false
+bed-mattress-king,King Mattress (80x76x12),bedroom,80,76,12,115,false,false,false
+bed-mattress-cal-king,California King Mattress (84x72x12),bedroom,84,72,12,120,false,false,false
+bed-boxspring-twin,Twin Box Spring (75x38x9),bedroom,75,38,9,40,false,false,false
+bed-boxspring-full,Full Box Spring (75x54x9),bedroom,75,54,9,55,false,false,false
+bed-boxspring-queen,Queen Box Spring (80x60x9),bedroom,80,60,9,65,false,false,false
+bed-boxspring-split-king,Split King Box Spring Half (80x38x9),bedroom,80,38,9,45,false,false,false
+bed-frame-disassembled,"Bed Frame Rails & Slats (Disassembled, 82x12x8)",bedroom,82,12,8,55,false,true,false
+bed-frame-assembled,Assembled Queen Storage Bed Base (82x62x16),bedroom,82,62,16,140,true,true,false
+bed-headboard,Queen/King Headboard (66x4x50),bedroom,66,4,50,48,false,false,false
+bed-dresser-6drawer,6-Drawer Wide Dresser (60x20x34),bedroom,60,20,34,145,true,true,false
+bed-chest-tall,Tall 5-Drawer Chest of Drawers (34x18x48),bedroom,34,18,48,115,true,true,false
+bed-dresser-3drawer,3-Drawer Compact Dresser (32x18x30),bedroom,32,18,30,75,true,true,false
+bed-nightstand,Nightstand / Bedside Table (22x18x24),bedroom,22,18,24,35,true,true,true
+bed-armoire,Armoire / Standing Wardrobe (40x22x72),bedroom,40,22,72,190,true,true,false
+bed-crib,"Baby Crib (Disassembled, 54x30x8)",bedroom,54,30,8,55,false,false,false
+bed-vanity-desk,Bedroom Vanity Desk & Stool (42x18x30),bedroom,42,18,30,65,true,true,false
+bed-storage-bench,Bedroom Storage Ottoman Bench (48x18x18),bedroom,48,18,18,42,true,true,false
+living-sofa-3seat,3-Seat Sofa / Couch (84x38x34),living,84,38,34,160,false,false,false
+living-loveseat,2-Seat Loveseat (60x36x34),living,60,36,34,115,false,false,false
+living-sectional-2pc,"2-Piece Sectional Sofa (Split Module, 80x38x34)",living,80,38,34,155,false,false,false
+living-sectional-l,Oversized L-Sectional Sofa (108x64x34),living,108,64,34,260,true,false,false
+living-sofa-sleeper,Pull-Out Sleeper Sofa (84x38x34),living,84,38,34,240,false,false,false
+living-recliner,Recliner Chair (38x36x40),living,38,36,40,110,true,false,false
+living-armchair,Accent Armchair (34x32x34),living,34,32,34,60,true,false,false
+living-ottoman,Living Room Ottoman (32x24x18),living,32,24,18,32,false,true,true
+living-coffee-table,Coffee Table (48x24x18),living,48,24,18,55,true,true,false
+living-coffee-table-lift,Lift-Top Coffee Table (48x26x20),living,48,26,20,85,true,true,false
+living-end-table,End / Side Table (22x22x24),living,22,22,24,28,true,true,true
+living-tv-console-60,"TV Stand / Media Console 60"" (60x18x24)",living,60,18,24,95,true,true,false
+living-tv-console-72,"Wide Media Console 72"" (72x18x26)",living,72,18,26,125,true,true,false
+living-bookcase-5shelf,5-Shelf Tall Bookcase (32x12x72),living,32,12,72,75,false,true,false
+living-kallax-4x4,4x4 Cube Shelf Unit / Kallax (58x15x58),living,58,15,58,95,true,true,false
+living-floor-lamp,Standing Floor Lamp (64x14x14),living,64,14,14,16,false,false,true
+living-area-rug,Rolled 8x10 Area Rug (96x10x10),living,96,10,10,48,false,false,false
+living-piano-upright,Upright Piano (58x26x50),living,58,26,50,480,true,false,false
+living-piano-baby-grand,"Baby Grand Piano (Legs Off, 64x58x22)",living,64,58,22,620,false,false,false
+living-peloton-bike,Stationary Exercise Bike / Peloton (48x24x53),living,48,24,53,135,true,false,false
+living-treadmill,Folded Treadmill (42x34x62),living,42,34,62,220,true,false,false
+living-hall-console,Entryway Console Table (48x14x32),living,48,14,32,48,true,true,false
+dining-table-4seat,4-Seat Dining Table (48x36x30),dining,48,36,30,90,false,true,false
+dining-table-6seat,6-Seat Dining Table (72x38x30),dining,72,38,30,135,false,true,false
+dining-table-8seat,8-Seat Large Dining Table (96x42x30),dining,96,42,30,185,false,true,false
+dining-table-top-flat,Disassembled Dining Tabletop (72x38x4),dining,72,38,4,95,false,false,false
+dining-chair,Dining Chair (20x20x36),dining,20,20,36,18,true,false,true
+dining-chair-pair,Nested Pair of Dining Chairs (22x22x42),dining,22,22,42,36,true,false,false
+dining-bench,Dining Table Bench (60x16x18),dining,60,16,18,42,false,true,false
+dining-bar-stool,Kitchen Bar Stool (18x18x34),dining,18,18,34,18,true,false,true
+dining-china-hutch,China Cabinet / Hutch (48x18x76),dining,48,18,76,210,true,false,false
+dining-sideboard,Sideboard / Buffet Server (60x18x34),dining,60,18,34,135,true,true,false
+dining-kitchen-island,Rolling Kitchen Island Cart (44x20x36),dining,44,20,36,110,true,true,false
+dining-bakers-rack,Baker's Rack / Pantry Shelf (36x16x68),dining,36,16,68,65,true,false,false
+dining-microwave,Countertop Microwave (22x17x13),dining,22,17,13,34,true,true,true
+dining-wine-fridge,Under-Counter Wine Fridge (24x24x34),dining,24,24,34,85,true,true,false
+dining-high-chair,Baby High Chair (24x22x38),dining,24,22,38,20,true,false,true
+dining-folding-table,6ft Folding Banquet Table (72x30x3),dining,72,30,3,32,false,false,false
+dining-bar-cart,Rolling Bar Cart (32x16x32),dining,32,16,32,34,true,false,true
+dining-trash-can,Stainless Kitchen Trash Can (18x14x26),dining,18,14,26,14,true,false,true
+office-desk-exec,Executive Office Desk (60x30x30),office,60,30,30,125,true,true,false
+office-desk-standing,"Standing Desk (Legs Detached, 60x30x6)",office,60,30,6,95,false,true,false
+office-desk-lshape,"L-Shaped Corner Desk (Split 2-Piece, 66x28x30)",office,66,28,30,140,true,true,false
+office-desk-writing,Small Writing Desk (42x24x30),office,42,24,30,55,true,true,false
+office-chair-ergo,Ergonomic Office Chair (27x27x42),office,27,27,42,42,true,false,false
+office-file-cabinet-2dr,2-Drawer Metal Filing Cabinet (22x15x28),office,22,15,28,65,true,true,false
+office-file-cabinet-4dr,4-Drawer Tall Metal Filing Cabinet (25x15x52),office,25,15,52,120,true,true,false
+office-monitor-box,Dual Monitor & PC Box (26x18x20),office,26,18,20,32,true,false,true
+office-printer-cart,Printer & Rolling Cart (24x20x28),office,24,20,28,48,true,true,false
+office-bookshelf-3tier,3-Tier Short Bookshelf (30x12x36),office,30,12,36,42,true,true,false
+office-drafting-table,Drafting / Art Table (48x30x32),office,48,30,32,75,true,false,false
+office-credenza,Office Storage Credenza (54x20x30),office,54,20,30,115,true,true,false
+office-whiteboard,Wall Whiteboard 4x3ft (48x2x36),office,48,2,36,22,false,false,true
+office-safe-home,Fireproof Home Safe (20x18x24),office,20,18,24,135,true,true,false
+appliance-fridge-french,French-Door Refrigerator (36x33x70),appliances,36,33,70,310,true,false,false
+appliance-fridge-topfreezer,Top-Freezer Refrigerator (30x32x66),appliances,30,32,66,210,true,false,false
+appliance-mini-fridge,Compact Mini Fridge (20x21x33),appliances,20,21,33,58,true,true,false
+appliance-washer,Washing Machine (27x30x39),appliances,27,30,39,190,true,true,false
+appliance-dryer,Clothes Dryer (27x30x39),appliances,27,30,39,140,true,true,false
+appliance-chest-freezer,Chest Deep Freezer (45x25x34),appliances,45,25,34,115,true,true,false
+appliance-upright-freezer,Upright Freezer (32x30x66),appliances,32,30,66,195,true,false,false
+appliance-range-stove,Kitchen Range / Stove Oven (30x29x47),appliances,30,29,47,195,true,false,false
+appliance-dishwasher,Standard Dishwasher (24x24x35),appliances,24,24,35,95,true,true,false
+appliance-portable-ac,Portable AC Unit (18x16x30),appliances,18,16,30,72,true,false,false
+appliance-dehumidifier,Dehumidifier / Air Purifier (15x12x24),appliances,15,12,24,35,true,false,true
+appliance-water-dispenser,Standing Water Cooler Dispenser (13x14x41),appliances,13,14,41,38,true,false,false
+appliance-laundry-pedestal,Washer/Dryer Pedestal Base (27x28x14),appliances,27,28,14,48,true,true,false
+appliance-laundry-hamper,Full Laundry Hamper / Basket (22x16x24),appliances,22,16,24,20,true,false,true
+garage-lawn-mower-push,"Push Lawn Mower (Handle Folded, 42x22x24)",garage_outdoor,42,22,24,85,true,false,false
+garage-lawn-mower-riding,Riding Lawn Tractor (66x42x40),garage_outdoor,66,42,40,440,true,false,false
+garage-gas-grill,Patio Gas Grill / BBQ (50x24x48),garage_outdoor,50,24,48,115,true,false,false
+garage-patio-set,Patio Table & Stacked Chairs (60x36x34),garage_outdoor,60,36,34,110,true,true,false
+garage-patio-umbrella,Patio Umbrella & Weighted Base (60x18x12),garage_outdoor,60,18,12,55,false,false,false
+garage-bicycle,Adult Bicycle / E-Bike (70x25x42),garage_outdoor,70,25,42,45,true,false,false
+garage-motorcycle,Street Motorcycle / Cruiser (86x34x48),garage_outdoor,86,34,48,480,true,false,false
+garage-kayak-10ft,10ft Kayak / Paddleboard (120x30x14),garage_outdoor,120,30,14,52,false,false,false
+garage-tool-chest,Rolling Steel Tool Chest (40x20x38),garage_outdoor,40,20,38,185,true,true,false
+garage-workbench,Garage Workbench (60x24x34),garage_outdoor,60,24,34,130,true,true,false
+garage-step-ladder,6ft A-Frame Step Ladder (72x22x7),garage_outdoor,72,22,7,22,false,false,false
+garage-trash-bin-32gal,32-Gallon Wheeled Trash Bin (24x22x36),garage_outdoor,24,22,36,24,true,false,false
+garage-snow-blower,2-Stage Snow Blower (48x26x40),garage_outdoor,48,26,40,195,true,false,false
+garage-wheelbarrow,Garden Wheelbarrow (56x26x24),garage_outdoor,56,26,24,42,false,false,false
+garage-hand-dolly,2-Wheel Hand Truck / Appliance Dolly (50x20x18),garage_outdoor,50,20,18,30,false,false,false
+garage-shelving-rack,"Garage Shelving Unit (Disassembled, 48x20x10)",garage_outdoor,48,20,10,52,false,true,false
+dorm-mattress-twin-xl,Twin XL Dorm Mattress (80x38x8),dorm_specialty,80,38,8,48,false,false,false
+dorm-microfridge,Dorm Mini-Fridge & Microwave Combo (20x20x44),dorm_specialty,20,20,44,85,true,true,false
+dorm-underbed-bin,Underbed Rolling Storage Bin (36x18x7),dorm_specialty,36,18,7,20,false,true,true
+specialty-stroller,Folded Baby Stroller (36x22x14),dorm_specialty,36,22,14,26,false,false,true
+specialty-packnplay,Folded Pack 'n Play Playard (30x11x11),dorm_specialty,30,11,11,24,false,true,true
+specialty-dog-crate,"Large Wire Dog Crate (Assembled, 42x28x30)",dorm_specialty,42,28,30,38,true,true,false
+specialty-aquarium-55gal,55-Gallon Empty Aquarium Tank (48x13x21),dorm_specialty,48,13,21,78,true,false,false
+dorm-drawer-cart,3-Drawer Rolling Dorm Plastic Cart (15x13x26),dorm_specialty,15,13,26,16,true,false,true
