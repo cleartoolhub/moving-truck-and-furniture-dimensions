@@ -1,6 +1,6 @@
 {
   "name": "@cleartoolhub/moving-truck-and-furniture-dimensions",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "description": "Moving truck & storage geometry dataset: 27 U-Haul/Penske/PODS/storage units, 128 household item dimensions & 6 home presets (JSON + CSV).",

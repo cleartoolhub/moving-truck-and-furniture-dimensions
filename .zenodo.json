@@ -1,0 +1,40 @@
+{
+  "title": "Moving Truck, Portable Pod, Storage Unit & Household Furniture Dimensions",
+  "upload_type": "dataset",
+  "description": "Moving truck & storage geometry dataset: 27 U-Haul/Penske/PODS/storage units, 128 household item dimensions & 6 home presets (JSON + CSV).",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "ClearToolHub Maintainers",
+      "affiliation": "ClearToolHub"
+    }
+  ],
+  "keywords": [
+    "moving",
+    "bin-packing",
+    "3d-packing",
+    "dimensions",
+    "open-data",
+    "dataset"
+  ],
+  "communities": [
+    {
+      "identifier": "cleartoolhub"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://loadfit.cleartoolhub.com",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://cleartoolhub.com",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ]
+}
